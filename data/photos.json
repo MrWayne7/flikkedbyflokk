@@ -3,7 +3,21 @@
   "name": "Flikked by Flokk",
   "handle": "flikkedbyflokk",
   "city": "Miami",
-  "site": "https://www.550flokk.com"
+  "site": "https://www.550flokk.com",
+  "framesFrom": [
+   "Doms Miami",
+   "Dreamhaus",
+   "Keinemusik",
+   "Bad Art Studios",
+   "Miami after dark"
+  ],
+  "sessions": [
+   "After Dark portrait",
+   "Nightlife / event",
+   "Artist / DJ",
+   "Car shoot",
+   "Brand campaign"
+  ]
  },
  "featured": {
   "hero": [
@@ -25,22 +39,37 @@
    {
     "title": "After Dark",
     "label": "01 · Nightlife",
-    "photo": "DfhtxNiluLb"
+    "photo": "DfhtxNiluLb",
+    "cats": [
+     "nightlife"
+    ]
    },
    {
     "title": "The Booth",
     "label": "02 · Artists & DJs",
-    "photo": "Dfr7ORkpcIF"
+    "photo": "Dfr7ORkpcIF",
+    "cats": [
+     "booth",
+     "studio"
+    ]
    },
    {
     "title": "Horsepower",
     "label": "03 · Cars",
-    "photo": "DTYmfYejwgU"
+    "photo": "DTYmfYejwgU",
+    "cats": [
+     "cars",
+     "city"
+    ]
    },
    {
     "title": "The Crowd",
     "label": "04 · Shows",
-    "photo": "DQ-Bn9oj3fE"
+    "photo": "DQ-Bn9oj3fE",
+    "cats": [
+     "crowd",
+     "culture"
+    ]
    }
   ],
   "contact": "DgqTaqdJccs",
@@ -52,7 +81,8 @@
    "DTXuz5ljQYw",
    "DQ-Bn9oj3fE",
    "Dfnhry6pTys"
-  ]
+  ],
+  "flash": "Dcrja3fFg2B"
  },
  "photos": [
   {
@@ -414,6 +444,40 @@
    "web": "photos/web/DQaKCtKDYgA.webp",
    "thumb": "photos/thumb/DQaKCtKDYgA.webp",
    "instagram": "https://www.instagram.com/p/DQaKCtKDYgA/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "nightlife",
+   "label": "Nightlife"
+  },
+  {
+   "id": "booth",
+   "label": "The Booth"
+  },
+  {
+   "id": "cars",
+   "label": "Horsepower"
+  },
+  {
+   "id": "portraits",
+   "label": "Portraits"
+  },
+  {
+   "id": "culture",
+   "label": "Culture"
+  },
+  {
+   "id": "crowd",
+   "label": "The Crowd"
+  },
+  {
+   "id": "city",
+   "label": "Miami"
+  },
+  {
+   "id": "studio",
+   "label": "Studio"
   }
  ]
 }
