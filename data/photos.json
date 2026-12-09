@@ -1,0 +1,419 @@
+{
+ "brand": {
+  "name": "Flikked by Flokk",
+  "handle": "flikkedbyflokk",
+  "city": "Miami",
+  "site": "https://www.550flokk.com"
+ },
+ "featured": {
+  "hero": [
+   "DesaLpljZUq",
+   "Dfnhry6pTys",
+   "DfK7iz_lpdZ",
+   "DQzksqZj7hr"
+  ],
+  "zoom": {
+   "center": "Dct4T0UFn4f",
+   "satellites": [
+    "DTBn5HbjVYv",
+    "DgF4DSypba-",
+    "DXbt6vbjQXl",
+    "DQaNL23DS9d"
+   ]
+  },
+  "series": [
+   {
+    "title": "After Dark",
+    "label": "01 · Nightlife",
+    "photo": "DfhtxNiluLb"
+   },
+   {
+    "title": "The Booth",
+    "label": "02 · Artists & DJs",
+    "photo": "Dfr7ORkpcIF"
+   },
+   {
+    "title": "Horsepower",
+    "label": "03 · Cars",
+    "photo": "DTYmfYejwgU"
+   },
+   {
+    "title": "The Crowd",
+    "label": "04 · Shows",
+    "photo": "DQ-Bn9oj3fE"
+   }
+  ],
+  "contact": "DgqTaqdJccs",
+  "circled": [
+   "Dct4T0UFn4f",
+   "DesaLpljZUq",
+   "DcrfqXQli-j",
+   "DTgf2InDR5L",
+   "DTXuz5ljQYw",
+   "DQ-Bn9oj3fE",
+   "Dfnhry6pTys"
+  ]
+ },
+ "photos": [
+  {
+   "id": "DgqTaqdJccs",
+   "title": "Portraits",
+   "category": "portraits",
+   "date": "2026-12-07",
+   "w": 1364,
+   "h": 1364,
+   "full": "photos/full/DgqTaqdJccs.jpg",
+   "web": "photos/web/DgqTaqdJccs.webp",
+   "thumb": "photos/thumb/DgqTaqdJccs.webp",
+   "instagram": "https://www.instagram.com/p/DgqTaqdJccs/"
+  },
+  {
+   "id": "DgF4DSypba-",
+   "title": "Culture",
+   "category": "culture",
+   "date": "2026-11-23",
+   "w": 1500,
+   "h": 2000,
+   "full": "photos/full/DgF4DSypba-.jpg",
+   "web": "photos/web/DgF4DSypba-.webp",
+   "thumb": "photos/thumb/DgF4DSypba-.webp",
+   "instagram": "https://www.instagram.com/p/DgF4DSypba-/"
+  },
+  {
+   "id": "Dfr7ORkpcIF",
+   "title": "The Booth",
+   "category": "booth",
+   "date": "2026-11-13",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/Dfr7ORkpcIF.jpg",
+   "web": "photos/web/Dfr7ORkpcIF.webp",
+   "thumb": "photos/thumb/Dfr7ORkpcIF.webp",
+   "instagram": "https://www.instagram.com/p/Dfr7ORkpcIF/"
+  },
+  {
+   "id": "DfnaQt5pZTd",
+   "title": "Portraits",
+   "category": "portraits",
+   "date": "2026-11-11",
+   "w": 1500,
+   "h": 2000,
+   "full": "photos/full/DfnaQt5pZTd.jpg",
+   "web": "photos/web/DfnaQt5pZTd.webp",
+   "thumb": "photos/thumb/DfnaQt5pZTd.webp",
+   "instagram": "https://www.instagram.com/p/DfnaQt5pZTd/"
+  },
+  {
+   "id": "Dfnhry6pTys",
+   "title": "Horsepower",
+   "category": "cars",
+   "date": "2026-11-11",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/Dfnhry6pTys.jpg",
+   "web": "photos/web/Dfnhry6pTys.webp",
+   "thumb": "photos/thumb/Dfnhry6pTys.webp",
+   "instagram": "https://www.instagram.com/p/Dfnhry6pTys/"
+  },
+  {
+   "id": "DfhtxNiluLb",
+   "title": "The Crowd",
+   "category": "crowd",
+   "date": "2026-11-09",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/DfhtxNiluLb.jpg",
+   "web": "photos/web/DfhtxNiluLb.webp",
+   "thumb": "photos/thumb/DfhtxNiluLb.webp",
+   "instagram": "https://www.instagram.com/p/DfhtxNiluLb/"
+  },
+  {
+   "id": "DfK7iz_lpdZ",
+   "title": "The Booth",
+   "category": "booth",
+   "date": "2026-10-31",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/DfK7iz_lpdZ.jpg",
+   "web": "photos/web/DfK7iz_lpdZ.webp",
+   "thumb": "photos/thumb/DfK7iz_lpdZ.webp",
+   "instagram": "https://www.instagram.com/p/DfK7iz_lpdZ/"
+  },
+  {
+   "id": "De9YksEFmjs",
+   "title": "Studio session",
+   "category": "studio",
+   "date": "2026-10-26",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/De9YksEFmjs.jpg",
+   "web": "photos/web/De9YksEFmjs.webp",
+   "thumb": "photos/thumb/De9YksEFmjs.webp",
+   "instagram": "https://www.instagram.com/p/De9YksEFmjs/"
+  },
+  {
+   "id": "Dewznp6FmT5",
+   "title": "Dreamhaus",
+   "category": "nightlife",
+   "date": "2026-10-21",
+   "w": 1365,
+   "h": 1820,
+   "full": "photos/full/Dewznp6FmT5.jpg",
+   "web": "photos/web/Dewznp6FmT5.webp",
+   "thumb": "photos/thumb/Dewznp6FmT5.webp",
+   "instagram": "https://www.instagram.com/p/Dewznp6FmT5/"
+  },
+  {
+   "id": "DeuMkZKFrQh",
+   "title": "Portraits",
+   "category": "portraits",
+   "date": "2026-10-20",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/DeuMkZKFrQh.jpg",
+   "web": "photos/web/DeuMkZKFrQh.webp",
+   "thumb": "photos/thumb/DeuMkZKFrQh.webp",
+   "instagram": "https://www.instagram.com/p/DeuMkZKFrQh/"
+  },
+  {
+   "id": "DesaLpljZUq",
+   "title": "The booth",
+   "category": "booth",
+   "date": "2026-10-19",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/DesaLpljZUq.jpg",
+   "web": "photos/web/DesaLpljZUq.webp",
+   "thumb": "photos/thumb/DesaLpljZUq.webp",
+   "instagram": "https://www.instagram.com/p/DesaLpljZUq/"
+  },
+  {
+   "id": "Dct4T0UFn4f",
+   "title": "Nightlife",
+   "category": "nightlife",
+   "date": "2026-08-31",
+   "w": 1500,
+   "h": 2000,
+   "full": "photos/full/Dct4T0UFn4f.jpg",
+   "web": "photos/web/Dct4T0UFn4f.webp",
+   "thumb": "photos/thumb/Dct4T0UFn4f.webp",
+   "instagram": "https://www.instagram.com/p/Dct4T0UFn4f/"
+  },
+  {
+   "id": "Dcr5XJTjU88",
+   "title": "Nightlife",
+   "category": "nightlife",
+   "date": "2026-08-30",
+   "w": 1500,
+   "h": 2000,
+   "full": "photos/full/Dcr5XJTjU88.jpg",
+   "web": "photos/web/Dcr5XJTjU88.webp",
+   "thumb": "photos/thumb/Dcr5XJTjU88.webp",
+   "instagram": "https://www.instagram.com/p/Dcr5XJTjU88/"
+  },
+  {
+   "id": "Dcrja3fFg2B",
+   "title": "Nightlife",
+   "category": "nightlife",
+   "date": "2026-08-30",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/Dcrja3fFg2B.jpg",
+   "web": "photos/web/Dcrja3fFg2B.webp",
+   "thumb": "photos/thumb/Dcrja3fFg2B.webp",
+   "instagram": "https://www.instagram.com/p/Dcrja3fFg2B/"
+  },
+  {
+   "id": "DcrfqXQli-j",
+   "title": "Nightlife",
+   "category": "nightlife",
+   "date": "2026-08-30",
+   "w": 1637,
+   "h": 2000,
+   "full": "photos/full/DcrfqXQli-j.jpg",
+   "web": "photos/web/DcrfqXQli-j.webp",
+   "thumb": "photos/thumb/DcrfqXQli-j.webp",
+   "instagram": "https://www.instagram.com/p/DcrfqXQli-j/"
+  },
+  {
+   "id": "DcreJZ9IkII",
+   "title": "Horsepower",
+   "category": "cars",
+   "date": "2026-08-30",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/DcreJZ9IkII.jpg",
+   "web": "photos/web/DcreJZ9IkII.webp",
+   "thumb": "photos/thumb/DcreJZ9IkII.webp",
+   "instagram": "https://www.instagram.com/p/DcreJZ9IkII/"
+  },
+  {
+   "id": "DcmNdmNFjwA",
+   "title": "Culture",
+   "category": "culture",
+   "date": "2026-08-28",
+   "w": 2000,
+   "h": 1333,
+   "full": "photos/full/DcmNdmNFjwA.jpg",
+   "web": "photos/web/DcmNdmNFjwA.webp",
+   "thumb": "photos/thumb/DcmNdmNFjwA.webp",
+   "instagram": "https://www.instagram.com/p/DcmNdmNFjwA/"
+  },
+  {
+   "id": "DXbt6vbjQXl",
+   "title": "Classic",
+   "category": "cars",
+   "date": "2026-04-22",
+   "w": 1440,
+   "h": 1920,
+   "full": "photos/full/DXbt6vbjQXl.jpg",
+   "web": "photos/web/DXbt6vbjQXl.webp",
+   "thumb": "photos/thumb/DXbt6vbjQXl.webp",
+   "instagram": "https://www.instagram.com/p/DXbt6vbjQXl/"
+  },
+  {
+   "id": "DVkJnkTjSxI",
+   "title": "Miami",
+   "category": "city",
+   "date": "2026-03-06",
+   "w": 1440,
+   "h": 1440,
+   "full": "photos/full/DVkJnkTjSxI.jpg",
+   "web": "photos/web/DVkJnkTjSxI.webp",
+   "thumb": "photos/thumb/DVkJnkTjSxI.webp",
+   "instagram": "https://www.instagram.com/p/DVkJnkTjSxI/"
+  },
+  {
+   "id": "DTgf2InDR5L",
+   "title": "After Dark at Doms",
+   "category": "nightlife",
+   "date": "2026-01-14",
+   "w": 1440,
+   "h": 1920,
+   "full": "photos/full/DTgf2InDR5L.jpg",
+   "web": "photos/web/DTgf2InDR5L.webp",
+   "thumb": "photos/thumb/DTgf2InDR5L.webp",
+   "instagram": "https://www.instagram.com/p/DTgf2InDR5L/"
+  },
+  {
+   "id": "DTbQKAKj5a1",
+   "title": "Horsepower",
+   "category": "cars",
+   "date": "2026-01-12",
+   "w": 1440,
+   "h": 961,
+   "full": "photos/full/DTbQKAKj5a1.jpg",
+   "web": "photos/web/DTbQKAKj5a1.webp",
+   "thumb": "photos/thumb/DTbQKAKj5a1.webp",
+   "instagram": "https://www.instagram.com/p/DTbQKAKj5a1/"
+  },
+  {
+   "id": "DTYmfYejwgU",
+   "title": "Horsepower",
+   "category": "cars",
+   "date": "2026-01-11",
+   "w": 1440,
+   "h": 961,
+   "full": "photos/full/DTYmfYejwgU.jpg",
+   "web": "photos/web/DTYmfYejwgU.webp",
+   "thumb": "photos/thumb/DTYmfYejwgU.webp",
+   "instagram": "https://www.instagram.com/p/DTYmfYejwgU/"
+  },
+  {
+   "id": "DTXuz5ljQYw",
+   "title": "Horsepower",
+   "category": "cars",
+   "date": "2026-01-11",
+   "w": 1440,
+   "h": 961,
+   "full": "photos/full/DTXuz5ljQYw.jpg",
+   "web": "photos/web/DTXuz5ljQYw.webp",
+   "thumb": "photos/thumb/DTXuz5ljQYw.webp",
+   "instagram": "https://www.instagram.com/p/DTXuz5ljQYw/"
+  },
+  {
+   "id": "DTJO3vND_a5",
+   "title": "Portraits",
+   "category": "portraits",
+   "date": "2026-01-05",
+   "w": 1440,
+   "h": 1920,
+   "full": "photos/full/DTJO3vND_a5.jpg",
+   "web": "photos/web/DTJO3vND_a5.webp",
+   "thumb": "photos/thumb/DTJO3vND_a5.webp",
+   "instagram": "https://www.instagram.com/p/DTJO3vND_a5/"
+  },
+  {
+   "id": "DTBn5HbjVYv",
+   "title": "Portraits",
+   "category": "portraits",
+   "date": "2026-01-02",
+   "w": 1440,
+   "h": 1919,
+   "full": "photos/full/DTBn5HbjVYv.jpg",
+   "web": "photos/web/DTBn5HbjVYv.webp",
+   "thumb": "photos/thumb/DTBn5HbjVYv.webp",
+   "instagram": "https://www.instagram.com/p/DTBn5HbjVYv/"
+  },
+  {
+   "id": "DQ-Bn9oj3fE",
+   "title": "Keinemusik",
+   "category": "crowd",
+   "date": "2025-11-12",
+   "w": 1440,
+   "h": 960,
+   "full": "photos/full/DQ-Bn9oj3fE.jpg",
+   "web": "photos/web/DQ-Bn9oj3fE.webp",
+   "thumb": "photos/thumb/DQ-Bn9oj3fE.webp",
+   "instagram": "https://www.instagram.com/p/DQ-Bn9oj3fE/"
+  },
+  {
+   "id": "DQ4qY-Pj3Lg",
+   "title": "Nightlife",
+   "category": "nightlife",
+   "date": "2025-11-10",
+   "w": 1440,
+   "h": 1920,
+   "full": "photos/full/DQ4qY-Pj3Lg.jpg",
+   "web": "photos/web/DQ4qY-Pj3Lg.webp",
+   "thumb": "photos/thumb/DQ4qY-Pj3Lg.webp",
+   "instagram": "https://www.instagram.com/p/DQ4qY-Pj3Lg/"
+  },
+  {
+   "id": "DQzksqZj7hr",
+   "title": "Echoes in eternity",
+   "category": "culture",
+   "date": "2025-11-08",
+   "w": 1440,
+   "h": 960,
+   "full": "photos/full/DQzksqZj7hr.jpg",
+   "web": "photos/web/DQzksqZj7hr.webp",
+   "thumb": "photos/thumb/DQzksqZj7hr.webp",
+   "instagram": "https://www.instagram.com/p/DQzksqZj7hr/"
+  },
+  {
+   "id": "DQaNL23DS9d",
+   "title": "Nightlife",
+   "category": "nightlife",
+   "date": "2025-10-29",
+   "w": 1440,
+   "h": 1706,
+   "full": "photos/full/DQaNL23DS9d.jpg",
+   "web": "photos/web/DQaNL23DS9d.webp",
+   "thumb": "photos/thumb/DQaNL23DS9d.webp",
+   "instagram": "https://www.instagram.com/p/DQaNL23DS9d/"
+  },
+  {
+   "id": "DQaKCtKDYgA",
+   "title": "Culture",
+   "category": "culture",
+   "date": "2025-10-29",
+   "w": 1440,
+   "h": 1920,
+   "full": "photos/full/DQaKCtKDYgA.jpg",
+   "web": "photos/web/DQaKCtKDYgA.webp",
+   "thumb": "photos/thumb/DQaKCtKDYgA.webp",
+   "instagram": "https://www.instagram.com/p/DQaKCtKDYgA/"
+  }
+ ]
+}
