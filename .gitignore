@@ -1,3 +1,10 @@
-.DS_Store
 .wrangler/
+.despliegues/
 node_modules/
+.DS_Store
+.env
+.dev.vars
+_img-originales/
+assets/originales/
+_comparaciones/
+*.antes-*

@@ -1,0 +1,6 @@
+# https://flikkedbyflokk.pages.dev/README.md respondia 200 como text/markdown
+# el 2026-12-20. Pages no lee .assetsignore; _redirects si.
+/*.md / 302
+/*.sh / 302
+/*.toml / 302
+/*.py / 302
