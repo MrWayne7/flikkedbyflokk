@@ -13,13 +13,16 @@
 <link rel="preload" as="fetch" href="data/photos.json" crossorigin>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0c0b'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23ff5b1f' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23ece6d9'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="photos/web/DesaLpljZUq.webp" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="lib/anton.woff2" crossorigin>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Flokk","alternateName":"Flikked by Flokk","jobTitle":"Photographer","homeLocation":{"@type":"Place","name":"Miami, FL"},"url":"https://www.550flokk.com","sameAs":["https://www.instagram.com/flikkedbyflokk/","https://www.instagram.com/550flokk/"]}}
 </script>
 <style>
+@font-face{font-family:"Anton";src:url(lib/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(lib/serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(lib/serif-i.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(lib/mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
 :root{
   --ink:#0c0c0b;--paper:#ece6d9;--paper2:#9d978a;--sodium:#ff2a36;--neon:#ff2a36;--line:rgba(236,230,217,.14);
   --display:"Anton",Impact,sans-serif;--serif:"Instrument Serif",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;
@@ -54,11 +57,6 @@ img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 28
 .cursor.has-label b{transform:scale(1.7)}.cursor.has-label span{opacity:1}.cursor.has-label i{opacity:0}
 @media (hover:none){.cursor{display:none}}
 
-/* loader */
-.loader{position:fixed;inset:0;z-index:95;display:grid;place-items:center;pointer-events:none}
-.loader .blade{position:absolute;left:0;right:0;height:50.5%;background:var(--ink)}
-.loader .blade.t{top:0}.loader .blade.b{bottom:0}
-.loader .num{position:relative;z-index:2;font:400 clamp(90px,18vw,240px)/.85 var(--display)}
 
 /* nav */
 .nav{position:fixed;inset:0 0 auto 0;z-index:80;display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);mix-blend-mode:difference}
@@ -73,7 +71,9 @@ img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 28
 
 /* hero */
 .hero{position:relative;height:100svh;min-height:520px;overflow:hidden}
-#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .7s}
+.con-3d #gl{opacity:1}.sin-gl #gl,.sin-gl #drive{display:none}
+.hero-foto{position:absolute;inset:0}.hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(12,12,11,.6))}
 .hero-ui{position:absolute;inset:auto 0 0 0;display:flex;justify-content:space-between;align-items:flex-end;padding:0 var(--pad) 18px;pointer-events:none}
 .hero h1{white-space:nowrap;font:400 clamp(70px,15vw,260px)/.78 var(--display);letter-spacing:-.01em;overflow:hidden;margin-left:-.03em}
 .hero h1 .ch{display:inline-block}
@@ -255,17 +255,18 @@ button.big-cta{text-align:left;color:var(--paper)}
 @media (max-width:700px){.fields{grid-template-columns:1fr}.wf{top:64px}}
 @media (hover:none){.sess span,.fields input{cursor:auto}}
 
-@media (prefers-reduced-motion:reduce){.grain,.rec::before{animation:none}.loader{display:none}}
+@media (prefers-reduced-motion:reduce){.grain,.rec::before{animation:none}}
 </style>
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zqibuckyk9");</script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "40d59c305d6e4cc7892f475fa5a54a38"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics --><script async type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "40d59c305d6e4cc7892f475fa5a54a38"}'></script><!-- End Cloudflare Web Analytics -->
+
+<!-- modo cliente --><style>.opina{--op-fondo:#ece6d9;--op-tinta:#0c0c0b;--op-acento:#ff2a36;--op-acento-tinta:#0c0c0b;--op-radio:0px;--op-boton:0px}</style><script src="cliente/cliente.js?v=c7604f" defer data-marca="Flikked by Flokk" data-idioma="en"></script><!-- /modo cliente -->
 </head>
 <body>
 <a class="skip" href="#block">Skip to the photos</a>
 <div class="grain" aria-hidden="true"></div>
 <div class="cursor" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><span></span></div>
 <div class="loupe" aria-hidden="true"></div>
-<div class="loader" aria-hidden="true"><div class="blade t"></div><div class="blade b"></div><div class="num">00</div></div>
 
 <header class="nav">
   <a href="#top" class="logo" aria-label="Flikked by Flokk, home">FLIKKED<em>by</em>FLOKK</a>
@@ -279,7 +280,7 @@ button.big-cta{text-align:left;color:var(--paper)}
 
 <main id="top">
   <section class="hero" aria-label="Featured photographs">
-    <canvas id="gl" aria-hidden="true"></canvas><div class="flash" id="flash"></div>
+    <div class="hero-foto"><img src="photos/web/DesaLpljZUq.webp" alt="DJ in the booth, photo by Flikked by Flokk, Miami" fetchpriority="high"></div><canvas id="gl" aria-hidden="true"></canvas><div class="flash" id="flash"></div>
     <div class="progress" aria-hidden="true"><i id="prog"></i></div>
     <div class="hero-ui">
       <div><span class="after">after dark</span><h1>FLIKKED</h1></div>
@@ -363,11 +364,11 @@ button.big-cta{text-align:left;color:var(--paper)}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="lib/gsap.min.js"></script>
+<script defer src="lib/ScrollTrigger.min.js"></script>
+<script defer src="lib/lenis.min.js"></script>
 <script type="module">
-import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
+import * as THREE from "./lib/three.js";
 
 /* ===== DATA: everything comes from data/photos.json (add photos there, see README) ===== */
 const DATA=await fetch("data/photos.json").then(r=>r.json());
@@ -405,21 +406,16 @@ PHOTOS.forEach((p,i)=>{const f=document.createElement("figure");f.className="fra
 /* ---------- smooth scroll ---------- */
 gsap.registerPlugin(ScrollTrigger);
 let lenis=null;
-if(!reduce){lenis=new Lenis({lerp:.09});lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);lenis.stop()}
+if(!reduce){lenis=new Lenis({lerp:.09});lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const t=document.querySelector(a.getAttribute("href"));if(!t)return;e.preventDefault();lenis?lenis.scrollTo(t,{duration:1.6}):t.scrollIntoView()}));
 const split=el=>{const t=el.textContent;el.textContent="";return [...t].map(c=>{const s=document.createElement("span");s.className="ch";s.textContent=c;el.appendChild(s);return s})};
 const h1=split(document.querySelector(".hero h1")),wm=split(document.getElementById("wordmark"));
 const fitWM=()=>{const el=document.getElementById("wordmark");el.style.fontSize="100px";el.style.fontSize=(100*(innerWidth-2*parseFloat(getComputedStyle(el.parentElement).paddingLeft))/el.scrollWidth*1.02)+"px";ScrollTrigger.refresh()};
 document.fonts.ready.then(fitWM);addEventListener("resize",fitWM);
 
-/* intro */
-const intro=gsap.timeline({paused:true}).from(h1,{yPercent:105,duration:1.2,ease:"expo.out",stagger:.04}).from(".nav,.hero-count,.progress",{opacity:0,duration:.8},"-=.7");
-const preload=[...new Set([...HERO,IDX[F.zoom.center],IDX[F.flash]])].filter(i=>i!==undefined).map(i=>new Promise(r=>{const im=new Image();im.onload=im.onerror=r;im.src=SRC[i]}));
-const ready=Promise.race([Promise.all(preload),new Promise(r=>setTimeout(r,7000))]);
-if(reduce)intro.progress(1);else{const n={v:0},el=document.querySelector(".loader .num");let done=0;preload.forEach(p=>p.then(()=>{done++;gsap.to(n,{v:Math.round(36*done/preload.length),duration:.6,ease:"power2.out",onUpdate:()=>el.textContent=pad(Math.round(n.v))})}));
-  const shut=gsap.timeline({paused:true,onComplete:()=>{lenis&&lenis.start();document.querySelector(".loader").remove()}})
-   .to(n,{v:36,duration:.4,onUpdate:()=>el.textContent=pad(Math.round(n.v))}).to(el,{opacity:0,duration:.2}).to(".loader .blade.t",{yPercent:-100,duration:.9,ease:"expo.inOut"},"s").to(".loader .blade.b",{yPercent:100,duration:.9,ease:"expo.inOut"},"s").add(()=>intro.play(),"s+=.25");
-  Promise.all([ready,new Promise(r=>setTimeout(r,1100))]).then(()=>shut.play())}
+/* the hero photo is plain HTML, so the page opens at once; WebGL fades in on top */
+const GL=(()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch(_){return false}})();
+if(!GL)document.documentElement.classList.add('sin-gl');
 
 if(!reduce){
   gsap.to(h1,{yPercent:i=>-30-(i%3)*22,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
@@ -582,7 +578,7 @@ document.getElementById("bookForm").addEventListener("submit",async e=>{e.preven
   setTimeout(()=>window.open("https://ig.me/m/"+DATA.brand.handle,"_blank","noopener"),650)});
 
 /* ---------- NIGHT DRIVE: scroll-driven 3D fly-through of the series ---------- */
-{
+if(GL){
 const drEl=document.getElementById("drive"),c2=document.getElementById("gl2");
 const CH=F.series.map(se=>({...se,items:PHOTOS.map((p,i)=>(se.cats||[]).includes(p.category)?i:-1).filter(i=>i>=0).slice(0,5)})).filter(c=>c.items.length);
 const stops=[];CH.forEach((c,ci)=>c.items.forEach(i=>stops.push({i,ch:ci})));
@@ -648,12 +644,14 @@ gsap.ticker.add(t=>{if(!DR.on)return;
 }
 
 /* ---------- WebGL hero ---------- */
+ScrollTrigger.sort();ScrollTrigger.refresh();
+if(GL)try{
 const canvas=document.getElementById("gl");
 const renderer=new THREE.WebGLRenderer({canvas,antialias:false,powerPreference:"high-performance"});
 renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));
 const scene=new THREE.Scene(),cam=new THREE.OrthographicCamera(-1,1,1,-1,0,1),tl=new THREE.TextureLoader();
-const texs=await Promise.all(HERO.map(i=>new Promise(r=>tl.load(SRC[i],t=>{t.colorSpace=THREE.SRGBColorSpace;t.minFilter=THREE.LinearFilter;r(t)}))));
-document.getElementById("ht").textContent=pad(texs.length);
+const texs=(await Promise.all(HERO.map(i=>new Promise(r=>tl.load(SRC[i],t=>{t.colorSpace=THREE.SRGBColorSpace;t.minFilter=THREE.LinearFilter;r(t)},undefined,()=>r(null)))))).filter(Boolean);
+if(!texs[0])throw 0;document.getElementById("ht").textContent=pad(texs.length);
 const U={t1:{value:texs[0]},t2:{value:texs[1%texs.length]},i1:{value:new THREE.Vector2(1,1)},i2:{value:new THREE.Vector2(1,1)},res:{value:new THREE.Vector2()},mouse:{value:new THREE.Vector2(.5,.5)},mixv:{value:0},time:{value:0},scrollv:{value:0},vel:{value:0}};
 const dims=(u,t)=>u.value.set(t.image.width,t.image.height);dims(U.i1,U.t1.value);dims(U.i2,U.t2.value);
 scene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({uniforms:U,
@@ -686,6 +684,8 @@ if(!reduce)cycle();
 canvas.parentElement.addEventListener("click",()=>{shutter();if(!reduce){gsap.killTweensOf(prog);advance();cycle()}});
 gsap.ticker.add(t=>{if(!heroOn)return;U.time.value=t;U.mouse.value.lerp(tgt,.08);
   const v=Math.hypot(U.mouse.value.x-lX,U.mouse.value.y-lY);lX=U.mouse.value.x;lY=U.mouse.value.y;U.vel.value+=(Math.min(v*20,1)-U.vel.value)*.1;renderer.render(scene,cam)});
+document.documentElement.classList.add('con-3d');
+}catch(_){document.documentElement.classList.add('sin-gl')}
 ScrollTrigger.sort();ScrollTrigger.refresh();
 </script>
 </body>

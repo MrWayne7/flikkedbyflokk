@@ -4,3 +4,6 @@ _comparaciones
 *.antes-webp
 *.antes-lcp
 index.html.antes-lcp
+
+README.md
+scripts
