@@ -406,7 +406,7 @@ PHOTOS.forEach((p,i)=>{const f=document.createElement("figure");f.className="fra
 /* ---------- smooth scroll ---------- */
 gsap.registerPlugin(ScrollTrigger);
 let lenis=null;
-if(!reduce){lenis=new Lenis({lerp:.09});lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+if(!reduce&&window.Lenis){lenis=new Lenis({lerp:.09});lenis.on("scroll",ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const t=document.querySelector(a.getAttribute("href"));if(!t)return;e.preventDefault();lenis?lenis.scrollTo(t,{duration:1.6}):t.scrollIntoView()}));
 const split=el=>{const t=el.textContent;el.textContent="";return [...t].map(c=>{const s=document.createElement("span");s.className="ch";s.textContent=c;el.appendChild(s);return s})};
 const h1=split(document.querySelector(".hero h1")),wm=split(document.getElementById("wordmark"));
